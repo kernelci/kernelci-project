@@ -19,7 +19,7 @@ contributing for an extended period of time may be removed.
 As of today, the committee is composed of the members listed below with their
 respective email address and IRC nicknames:
 
-* [Ben Copeland](maito:<ben.copeland@linaro.org>)
+* [Ben Copeland](mailto:<ben.copeland@linaro.org>) - (Chair)
 * [Denys Fedoryshchenko](mailto:<denys.f@collabora.com>) - (Infra Committee Lead)
 * [Greg KH](mailto:<gregkh@linuxfoundation.org>)
 * [Mark Brown](mailto:<broonie@kernel.org>)
@@ -28,12 +28,14 @@ respective email address and IRC nicknames:
 
 
 With the exception of the Infra Committee representative the term of the current
-members lasts for a year, finishing at October 31st, 2026.
+members lasts for a year, finishing at October 31st, 2027.
 
-The Technical Charter as amended in July 2026 sets the TSC at three voting
-members determined by election plus the Infrastructure Lead.  The members listed
-above hold their seats until the end of the current term; the reduced
-composition takes effect from the next election.
+The Technical Charter, as amended in December 2026, sets the TSC at up to five
+voting members determined by election plus the Infrastructure Lead.
+
+TSC elections are run by the TSC: candidates are invited to stand, and the TSC
+votes on the members for the coming term.  This process is documented here as
+allowed by paragraph *2.b* of the charter.
 
 
 ## Communication
@@ -100,7 +102,7 @@ motion is moved.
 
 ### Members
 
-The voting members of the TSC are three members determined by election plus the
+The voting members of the TSC are up to five members determined by election plus the
 Infrastructure Lead.  The Infrastructure Lead is elected jointly by the voting
 members of the TSC and of the [Infrastructure
 Committee](/org/working-groups/#infrastructure-committee) for a two-year term.

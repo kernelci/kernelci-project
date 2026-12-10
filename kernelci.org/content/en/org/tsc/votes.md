@@ -11,6 +11,9 @@ outcome and a more detailed section listing each individual vote.
 
 | Date                      | Motion                                                          | Status    |
 |---------------------------|-----------------------------------------------------------------|-----------|
+| [2026-12-10](#2026-12-10) | Elect Ben Copeland as TSC Chair                                 | Approved  |
+| [2026-12-10](#2026-12-10) | Elect TSC members for 2026-2027                                 | Approved  |
+| [2026-12-10](#2026-12-10) | Amend Technical Charter: up to five elected TSC members         | Approved  |
 | [2025-11-27](#2025-11-27) | Add TSC Member: Minas Hambardzumyan                             | Approved  |
 | [2025-11-27](#2025-11-27) | Add TSC Member: Ben Copeland                                    | Approved  |
 | [2025-11-27](#2025-11-27) | Approve adding new TSC members under new charter                | Approved  |
@@ -55,6 +58,34 @@ outcome and a more detailed section listing each individual vote.
 | [2021-07-13](#2021-07-13) | Add TSC member: Arisu                                           | Approved  |
 
 ## Votes
+
+### 2026-12-10
+
+**Motion: Amend section 2.b of the Technical Charter to allow up to five elected TSC members**
+* Description: Change "The voting members of the TSC consist of (3) members determined by election plus the Infrastructure Lead" to "The voting members of the TSC consist of up to (5) members determined by election plus the Infrastructure Lead".  Requires a two-thirds vote of the entire TSC (charter section 9) and is subject to approval by LF Projects.
+* Result: approved
+* Effective date: 2026-12-10
+* Voting method: email
+* Voting members: bhcopeland, broonie, gregkh, minas, yogesh
+* Vote count: 5/5/6 in favour
+* Links: [kernelci-tsc thread](https://groups.io/g/kernelci-tsc/message/1368)
+
+**Motion: Elect TSC members for 2026-2027**
+* Description: Ben Copeland, Mark Brown, Minas Hambardzumyan, Yogesh Lal and Greg KH are elected for a one-year term, alongside Denys Fedoryshchenko as Infrastructure Lead.
+* Result: approved
+* Effective date: 2026-12-10
+* Voting method: email
+* Voting members: bhcopeland, broonie, gregkh, minas, yogesh
+* Vote count: 5/5/6 in favour
+* Links: [kernelci-tsc thread](https://groups.io/g/kernelci-tsc/message/1368)
+
+**Motion: Elect Ben Copeland as TSC Chair**
+* Result: approved
+* Effective date: 2026-12-10
+* Voting method: email
+* Voting members: bhcopeland, broonie, gregkh, minas, yogesh
+* Vote count: 5/5/6 in favour
+* Links: [kernelci-tsc thread](https://groups.io/g/kernelci-tsc/message/1368)
 
 ### 2025-11-27
 
